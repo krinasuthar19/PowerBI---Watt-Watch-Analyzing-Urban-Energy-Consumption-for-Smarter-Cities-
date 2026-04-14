@@ -1,57 +1,120 @@
-⚡ WattWatch: Urban Energy Consumption Analysis
-📌 Overview
+# ⚡ WattWatch - Urban Energy Consumption Analysis 
 
-WattWatch is a data analytics project focused on analyzing urban energy consumption using SQL and Power BI. The project transforms smart meter data into actionable insights to improve energy efficiency, infrastructure reliability, and decision-making in smart cities.
+## 📌 Overview
 
-📂 Dataset
+WattWatch is a data analytics project focused on analyzing urban energy consumption across major Indian cities using real-world smart meter data for the year 2025.
 
-File: SmartCityEnergy.csv
+The project aims to identify energy usage patterns, peak demand trends, infrastructure reliability issues, and cost implications using SQL-based analysis and Power BI visualization.
 
-Key Features:
+---
 
-MeterID – Unique smart meter ID
-Zone – North, South, Central, East, West
-ConsumerType – Residential, Commercial, Industrial
-Date – Energy reading date
-EnergyConsumed_kWh – Total consumption
-PeakUsage_kWh – Maximum hourly usage
-OutageMinutes – Power outage duration
-MeterStatus – Active/Faulty
-TariffRate – Cost per kWh
-🛠️ Tech Stack
-MySQL (Data Analysis)
-Power BI (Dashboard & Visualization)
-Excel (Data Handling)
-🔍 SQL Analysis
-Analyzed total and average energy consumption by zone
-Identified top energy-consuming consumer types
-Evaluated monthly consumption trends
-Calculated estimated energy cost per zone
-Detected high outage and faulty meter patterns
-Compared weekday vs weekend peak usage
-📊 Dashboard Features
-Geo Heatmap – Energy usage by zone
-Line Chart – Monthly consumption trends
-Bar Chart – Consumption by consumer type
+## 🎯 Objectives
 
-KPI Metrics:
+* Analyze energy consumption patterns across cities
+* Compare consumption across consumer types (Industrial, Commercial, Residential)
+* Identify high-demand cities and peak usage trends
+* Evaluate outage patterns and infrastructure stress
+* Support data-driven decision-making for smart cities
 
-Total Consumption
-Average Peak Usage
-Total Outage Minutes
-Estimated Energy Cost
+---
 
-Interactivity:
+## 📂 Dataset
 
-Filters for Zone, Consumer Type, Date
-Conditional formatting for outage severity
-📈 Key Insights
-Industrial sector contributes highest energy consumption
-Certain zones act as high-demand energy hotspots
-Peak usage is higher on weekdays
-High consumption + high outages indicate infrastructure stress
-🚀 Outcomes
-Identified inefficiencies in energy usage
-Supported data-driven decision making
-Highlighted areas for infrastructure improvement
-Encouraged sustainable energy planning
+**File:** `SmartCityEnergy.csv`
+
+### Features:
+
+* MeterID – Unique identifier for each meter
+* City – Ahmedabad, Bangalore, Delhi, Mumbai, Hyderabad, Chennai, Kolkata, Jaipur, Pune, Surat
+* ConsumerType – Residential, Commercial, Industrial
+* Date – Energy reading date (2025)
+* EnergyConsumed_kWh – Total energy consumption
+* PeakUsage_kWh – Maximum usage
+* OutageMinutes – Power outage duration
+* MeterStatus – Active / Faulty
+* TariffRate – Cost per unit
+
+---
+
+## 🛠️ Tech Stack
+
+* **MySQL** – Data querying and analysis
+* **Power BI** – Dashboard and visualization
+* **Excel** – Data cleaning and preprocessing
+
+---
+
+## 🔍 Data Analysis (SQL)
+
+Performed analysis to:
+
+* Calculate total and average energy consumption
+* Identify top-consuming cities and consumer types
+* Analyze monthly energy trends
+* Calculate total outage duration
+* Estimate energy cost
+* Evaluate meter status (Active vs Faulty)
+
+---
+
+## 📊 Dashboard Features
+
+### KPI Metrics:
+
+* Average Peak Usage (kWh)
+* Total Outage Minutes
+* Total Energy Consumption (kWh)
+* Total Estimated Cost
+
+### Visualizations:
+
+* Line chart – Monthly consumption trends
+* Bar chart – Consumption by consumer type
+* Geo heatmap – City-wise energy distribution
+* Table – Meter details and status
+
+### Interactivity:
+
+* Filters for City, Consumer Type, and Time Period
+* Dynamic updates using slicers
+
+---
+
+## 📈 Key Insights
+
+* Industrial sector consumes the highest energy
+* Cities like Mumbai, Delhi, and Bangalore are high-demand zones
+* Energy consumption fluctuates across months
+* High consumption areas show higher outage durations
+* Peak usage indicates potential system overload
+* Most meters are active, but faulty meters require monitoring
+
+---
+
+## 🚀 Outcomes
+
+* Identified energy consumption patterns across cities
+* Highlighted infrastructure stress and outage issues
+* Enabled data-driven insights for energy planning
+* Demonstrated the use of visualization for smart city analytics
+
+---
+
+## 🔮 Future Scope
+
+* Implement machine learning for energy prediction
+* Integrate real-time IoT-based data
+* Perform anomaly detection for outages
+* Expand dataset for deeper analysis
+
+---
+
+## 📌 Author
+
+**Krina Suthar**
+
+---
+
+## 📎 License
+
+This project is for academic and learning purposes.
